@@ -1,0 +1,15 @@
+build/
+build_*/
+last_game.txt
+__pycache__/
+*.pyc
+CLAUDE.local.md
+*.db
+.DS_Store
+
+gomoku.en.subject.pdf
+
+# Font assets copied at build time (not committed — run `make` to populate)
+assets/fonts/*.ttf
+assets/fonts/*.otf
+assets/fonts/*.ttc
